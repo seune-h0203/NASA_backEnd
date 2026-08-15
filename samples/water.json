@@ -1,0 +1,133 @@
+{
+  "reportId": 3102,
+  "planetId": "water",
+  "planetName": "수분별",
+  "emoji": "💧",
+  "visitOrdinal": 4,
+  "period": {
+    "start": "2026-08-01",
+    "end": "2026-08-05",
+    "days": 5
+  },
+  "headline": {
+    "totalMl": 5000,
+    "logCount": 20,
+    "avgMlPerDay": 1000,
+    "goalMl": 2000,
+    "achieveRate": 0.5
+  },
+  "charts": {
+    "hourlyDistribution": [
+      {
+        "hour": 0,
+        "count": 0
+      },
+      {
+        "hour": 1,
+        "count": 0
+      },
+      {
+        "hour": 2,
+        "count": 0
+      },
+      {
+        "hour": 3,
+        "count": 0
+      },
+      {
+        "hour": 4,
+        "count": 0
+      },
+      {
+        "hour": 5,
+        "count": 0
+      },
+      {
+        "hour": 6,
+        "count": 0
+      },
+      {
+        "hour": 7,
+        "count": 1
+      },
+      {
+        "hour": 8,
+        "count": 1
+      },
+      {
+        "hour": 9,
+        "count": 1
+      },
+      {
+        "hour": 10,
+        "count": 2
+      },
+      {
+        "hour": 11,
+        "count": 2
+      },
+      {
+        "hour": 12,
+        "count": 2
+      },
+      {
+        "hour": 13,
+        "count": 2
+      },
+      {
+        "hour": 14,
+        "count": 3
+      },
+      {
+        "hour": 15,
+        "count": 2
+      },
+      {
+        "hour": 16,
+        "count": 2
+      },
+      {
+        "hour": 17,
+        "count": 1
+      },
+      {
+        "hour": 18,
+        "count": 1
+      },
+      {
+        "hour": 19,
+        "count": 0
+      },
+      {
+        "hour": 20,
+        "count": 0
+      },
+      {
+        "hour": 21,
+        "count": 0
+      },
+      {
+        "hour": 22,
+        "count": 0
+      },
+      {
+        "hour": 23,
+        "count": 0
+      }
+    ],
+    "peakHour": 14,
+    "longestGapHours": 13.0
+  },
+  "insight": {
+    "comment": "물 마시는 습관이 자리를 잡았어! 오후엔 잘 챙기는데 아침엔 조금 뜸하네.",
+    "feedback": null,
+    "highlights": [],
+    "nudges": [
+      {
+        "text": "일어나자마자 한 잔부터 시작해볼까?",
+        "actionHint": "log_water"
+      }
+    ]
+  },
+  "previousReportId": 2955
+}

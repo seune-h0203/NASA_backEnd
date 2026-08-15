@@ -1,0 +1,182 @@
+{
+  "reportId": 3103,
+  "planetId": "emotion",
+  "planetName": "감정별",
+  "emoji": "💗",
+  "visitOrdinal": 2,
+  "period": {
+    "start": "2026-08-01",
+    "end": "2026-08-08",
+    "days": 8
+  },
+  "headline": {
+    "emotionActivityCount": 20,
+    "dominantEmotion": "STRESSED",
+    "dominantEmotionLabel": "스트레스",
+    "diaryCount": 5
+  },
+  "charts": {
+    "emotionCounts": [
+      {
+        "code": "HAPPY",
+        "emoji": "😊",
+        "label": "기쁨",
+        "count": 6,
+        "valence": 2
+      },
+      {
+        "code": "CALM",
+        "emoji": "😌",
+        "label": "평온",
+        "count": 0,
+        "valence": 1
+      },
+      {
+        "code": "NEUTRAL",
+        "emoji": "😐",
+        "label": "보통",
+        "count": 0,
+        "valence": 0
+      },
+      {
+        "code": "ANXIOUS",
+        "emoji": "😟",
+        "label": "불안",
+        "count": 3,
+        "valence": -1
+      },
+      {
+        "code": "SAD",
+        "emoji": "😢",
+        "label": "슬픔",
+        "count": 0,
+        "valence": -2
+      },
+      {
+        "code": "ANGRY",
+        "emoji": "😠",
+        "label": "화남",
+        "count": 3,
+        "valence": -2
+      },
+      {
+        "code": "STRESSED",
+        "emoji": "😰",
+        "label": "스트레스",
+        "count": 8,
+        "valence": -2
+      }
+    ],
+    "dailyValence": [
+      {
+        "date": "2026-08-03",
+        "avgValence": -0.5,
+        "logCount": 2
+      },
+      {
+        "date": "2026-08-04",
+        "avgValence": -1.0,
+        "logCount": 3
+      },
+      {
+        "date": "2026-08-05",
+        "avgValence": -2.0,
+        "logCount": 3
+      },
+      {
+        "date": "2026-08-06",
+        "avgValence": -1.2,
+        "logCount": 2
+      },
+      {
+        "date": "2026-08-07",
+        "avgValence": 1.5,
+        "logCount": 4
+      },
+      {
+        "date": "2026-08-08",
+        "avgValence": 1.0,
+        "logCount": 3
+      }
+    ],
+    "hourlyValence": [
+      {
+        "hour": 9,
+        "avgValence": 0.2,
+        "count": 3
+      },
+      {
+        "hour": 14,
+        "avgValence": -0.6,
+        "count": 4
+      },
+      {
+        "hour": 20,
+        "avgValence": -1.8,
+        "count": 6
+      },
+      {
+        "hour": 22,
+        "avgValence": -1.4,
+        "count": 4
+      }
+    ],
+    "hashtags": [
+      {
+        "tag": "프로젝트",
+        "count": 5
+      },
+      {
+        "tag": "산책",
+        "count": 4
+      },
+      {
+        "tag": "마감",
+        "count": 3
+      },
+      {
+        "tag": "부담",
+        "count": 3
+      },
+      {
+        "tag": "안정",
+        "count": 2
+      }
+    ]
+  },
+  "insight": {
+    "comment": "이번 여행에선 프로젝트 마감 얘기가 자주 나왔어. 초반엔 부담이 컸는데 후반엔 '산책하면 마음이 안정된다'는 얘기가 나온 게 인상적이야.",
+    "feedback": "저녁 시간에 스트레스 표현이 몰려 있었고, 일기에도 '지쳤다', '부담'이 반복됐어요. 다음엔 하루 중간에 짧게라도 남겨볼까요?",
+    "highlights": [
+      {
+        "slot": "peak",
+        "date": "2026-08-05",
+        "emotion": "STRESSED",
+        "emoji": "😰",
+        "excerpt": "프로젝트 마감이 다가와서 부담이 컸다...",
+        "reaction": "이 날 정말 애썼구나",
+        "valence": -2
+      },
+      {
+        "slot": "turning_point",
+        "date": "2026-08-07",
+        "emotion": "HAPPY",
+        "emoji": "😊",
+        "excerpt": "며칠 잘 못 자다가 오늘 푹 잤다. 몸이 가벼워졌다.",
+        "reaction": "몸이 회복되는 시간",
+        "valence": 1.5
+      }
+    ],
+    "nudges": [
+      {
+        "text": "감정일기 3회 이상, 계속 유지해봐요",
+        "actionHint": "log_diary"
+      },
+      {
+        "text": "산책이 도움이 되고 있어요. 생활습관별과 함께 챙겨봐요",
+        "actionHint": "goto_planet_lifestyle"
+      }
+    ]
+  },
+  "previousReportId": 2801
+}

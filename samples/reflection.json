@@ -1,0 +1,114 @@
+{
+  "reportId": 3105,
+  "planetId": "reflection",
+  "planetName": "회고별",
+  "emoji": "📖",
+  "visitOrdinal": 1,
+  "period": {
+    "start": "2026-07-13",
+    "end": "2026-08-09",
+    "days": 28
+  },
+  "headline": {
+    "wellnessScore": 80,
+    "grade": "좋음",
+    "reflectionCount": 7,
+    "weeksCovered": 4
+  },
+  "charts": {
+    "weeklyTrend": [
+      {
+        "week": "7월 3주",
+        "totalLogs": 28,
+        "wellnessScore": 58,
+        "byPlanet": {
+          "meal": 9,
+          "water": 10,
+          "emotion": 5,
+          "lifestyle": 3,
+          "reflection": 1
+        }
+      },
+      {
+        "week": "7월 4주",
+        "totalLogs": 35,
+        "wellnessScore": 64,
+        "byPlanet": {
+          "meal": 12,
+          "water": 12,
+          "emotion": 6,
+          "lifestyle": 4,
+          "reflection": 1
+        }
+      },
+      {
+        "week": "8월 1주",
+        "totalLogs": 41,
+        "wellnessScore": 72,
+        "byPlanet": {
+          "meal": 14,
+          "water": 12,
+          "emotion": 9,
+          "lifestyle": 4,
+          "reflection": 2
+        }
+      },
+      {
+        "week": "8월 2주",
+        "totalLogs": 46,
+        "wellnessScore": 77,
+        "byPlanet": {
+          "meal": 15,
+          "water": 13,
+          "emotion": 10,
+          "lifestyle": 5,
+          "reflection": 3
+        }
+      }
+    ],
+    "starRadar": [
+      {
+        "planetId": "meal",
+        "label": "식사별",
+        "score": 72,
+        "weight": 0.25
+      },
+      {
+        "planetId": "water",
+        "label": "수분별",
+        "score": 50,
+        "weight": 0.2
+      },
+      {
+        "planetId": "emotion",
+        "label": "감정별",
+        "score": 100,
+        "weight": 0.25
+      },
+      {
+        "planetId": "lifestyle",
+        "label": "생활습관별",
+        "score": 86,
+        "weight": 0.2
+      },
+      {
+        "planetId": "reflection",
+        "label": "회고별",
+        "score": 100,
+        "weight": 0.1
+      }
+    ]
+  },
+  "insight": {
+    "comment": "4주 동안 주간 기록이 28회에서 46회로 늘었어. 감정과 생활습관이 특히 안정적이었고, 수분이 아직 목표의 절반이야.",
+    "feedback": null,
+    "highlights": [],
+    "nudges": [
+      {
+        "text": "수분별이 가장 뒤처져 있어요. 다음 주기엔 여기부터 채워볼까요?",
+        "actionHint": "goto_planet_water"
+      }
+    ]
+  },
+  "previousReportId": null
+}
