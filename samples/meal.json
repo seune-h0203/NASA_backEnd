@@ -1,0 +1,107 @@
+{
+  "reportId": 3101,
+  "planetId": "meal",
+  "planetName": "식사별",
+  "emoji": "🍽",
+  "visitOrdinal": 3,
+  "period": {
+    "start": "2026-08-04",
+    "end": "2026-08-07",
+    "days": 3
+  },
+  "headline": {
+    "avgKcal": 612,
+    "mealCount": 8,
+    "regularityPct": 72,
+    "weightedAvgSDMinutes": 25.2,
+    "photoAnalysisCount": 5
+  },
+  "charts": {
+    "macroDonut": [
+      {
+        "key": "carb",
+        "label": "탄수화물",
+        "grams": 68,
+        "kcal": 272,
+        "pct": 49,
+        "color": "#FFD98E"
+      },
+      {
+        "key": "protein",
+        "label": "단백질",
+        "grams": 28,
+        "kcal": 112,
+        "pct": 20,
+        "color": "#F0A8C8"
+      },
+      {
+        "key": "fat",
+        "label": "지방",
+        "grams": 19,
+        "kcal": 171,
+        "pct": 31,
+        "color": "#A8DFC0"
+      }
+    ],
+    "mealDistribution": [
+      {
+        "mealType": "BREAKFAST",
+        "label": "아침",
+        "count": 1,
+        "skipRate": 0.67,
+        "avgKcal": 320,
+        "avgTime": "08:40",
+        "timeSDMinutes": 55
+      },
+      {
+        "mealType": "LUNCH",
+        "label": "점심",
+        "count": 3,
+        "skipRate": 0.0,
+        "avgKcal": 680,
+        "avgTime": "12:35",
+        "timeSDMinutes": 18
+      },
+      {
+        "mealType": "DINNER",
+        "label": "저녁",
+        "count": 3,
+        "skipRate": 0.0,
+        "avgKcal": 705,
+        "avgTime": "19:20",
+        "timeSDMinutes": 21
+      },
+      {
+        "mealType": "SNACK",
+        "label": "간식",
+        "count": 1,
+        "skipRate": null,
+        "avgKcal": 180,
+        "avgTime": "22:05",
+        "timeSDMinutes": null
+      }
+    ],
+    "frequentFoods": [
+      {
+        "name": "연어샐러드",
+        "count": 3
+      },
+      {
+        "name": "닭가슴살",
+        "count": 2
+      }
+    ]
+  },
+  "insight": {
+    "comment": "이번 여행은 3일 동안 규칙적으로 챙긴 날이 이어졌네. 특히 저녁 시간대 식사가 안정적이었어.",
+    "feedback": null,
+    "highlights": [],
+    "nudges": [
+      {
+        "text": "아침을 거르는 날이 아직 있어요. 과일 한 조각부터 어때요?",
+        "actionHint": "log_meal_breakfast"
+      }
+    ]
+  },
+  "previousReportId": 2870
+}

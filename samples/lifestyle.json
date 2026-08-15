@@ -1,0 +1,84 @@
+{
+  "reportId": 3104,
+  "planetId": "lifestyle",
+  "planetName": "생활습관별",
+  "emoji": "🏃",
+  "visitOrdinal": 1,
+  "period": {
+    "start": "2026-08-03",
+    "end": "2026-08-08",
+    "days": 6
+  },
+  "headline": {
+    "streak": 6,
+    "exerciseLogCount": 6,
+    "activeDayCount": 4,
+    "totalMinutes": 210
+  },
+  "charts": {
+    "typeBreakdown": [
+      {
+        "type": "EXERCISE",
+        "label": "운동",
+        "count": 6,
+        "minutes": 150
+      },
+      {
+        "type": "WALK",
+        "label": "걷기",
+        "count": 4,
+        "minutes": 60
+      },
+      {
+        "type": "STRETCH",
+        "label": "스트레칭",
+        "count": 0,
+        "minutes": 0
+      }
+    ],
+    "dailyPresence": [
+      {
+        "date": "2026-08-03",
+        "active": true,
+        "count": 2
+      },
+      {
+        "date": "2026-08-04",
+        "active": true,
+        "count": 2
+      },
+      {
+        "date": "2026-08-05",
+        "active": true,
+        "count": 3
+      },
+      {
+        "date": "2026-08-06",
+        "active": false,
+        "count": 0
+      },
+      {
+        "date": "2026-08-07",
+        "active": true,
+        "count": 3
+      },
+      {
+        "date": "2026-08-08",
+        "active": false,
+        "count": 0
+      }
+    ]
+  },
+  "insight": {
+    "comment": "격한 운동보다 꾸준함이 더 값져요. 이번엔 하루도 안 빠졌네!",
+    "feedback": null,
+    "highlights": [],
+    "nudges": [
+      {
+        "text": "다음 여행엔 스트레칭도 한 번 넣어볼까?",
+        "actionHint": "log_activity_stretch"
+      }
+    ]
+  },
+  "previousReportId": null
+}
